@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Your Tour</title>
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+  <main class="wrap">
+
+   
+    <section class="summary">
+
+      
+      <img id="destImg" class="dest-photo">
+
+      
+      <img id="destImg2" class="dest-photo second-photo">
+
+      <h2 id="destTitle">Destination</h2>
+      <p class="muted">
+        <span id="daysText"></span>
+        <span id="priceText"></span>
+      </p>
+    </section>
+
+   
+    <section class="form-card">
+      <h3>Enter your details</h3>
+      <form id="bookingForm">
+
+        <input type="hidden" id="destHidden">
+
+        <label>Full Name
+          <input type="text" id="name" required placeholder="Your name">
+        </label>
+
+        <label>Email
+          <input type="email" id="email" required placeholder="you@example.com">
+        </label>
+
+        <label>Phone
+          <input type="tel" id="phone" required placeholder="+91 98XXXXXXXX">
+        </label>
+
+       <label>Travel Date
+                <input type="date" id="dates" required>
+       </label>
+
+
+        <label>Travellers
+          <input type="number" id="travellers" min="1" value="2">
+        </label>
+
+        <label>Message (optional)
+          <textarea id="message" rows="3"></textarea>
+        </label>
+
+        <button type="submit" class="btn">Submit Booking Request</button>
+        <p id="status"></p>
+
+      </form>
+    </section>
+
+  </main>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="booking.js"></script>
+<script>
+
+  const dateInput = document.getElementById("dates");
+  const today = new Date().toISOString().split("T")[0];
+  dateInput.setAttribute("min", today);
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>SkyRoute Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SkyRoute Travels</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#packageSection">Packages</a>
+        <a href="#reviews">Reviews</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Find Your Perfect Travel Destination</h2>
+    <p>We provide best tour packages at affordable prices.</p>
+    <button id="exploreBtn" onclick="document.getElementById('packageSection').scrollIntoView({behavior:'smooth'})">
+        Explore Packages
+    </button>
+</section>
+
+<section class="packages" id="packageSection">
+    <h2>Popular Packages</h2>
+
+    <div class="package-grid">
+
+       
+        <div class="card">
+            <img src="goa.jpg" alt="Goa Beach Tour">
+            <h3>Goa Beach Tour</h3>
+            <p>3 Nights / 4 Days — ₹17,999</p>
+            <a class="bookBtn" href="booking.html?destination=Goa Beach Tour&days=4&price=17999&img=goa.jpg">Book Now</a>
+        </div>
+
+       
+        <div class="card">
+            <img src="Rishikesh.jpg" alt="Rishikesh Adventure">
+            <h3>Rishikesh Adventure</h3>
+            <p>2 Nights / 3 Days — ₹9,999</p>
+            <a class="bookBtn" href="booking.html?destination=Rishikesh Adventure&days=3&price=9999&img=Rishikesh.jpg">Book Now</a>
+        </div>
+
+       
+        <div class="card">
+            <img src="paris.jpg" alt="Paris Romantic Trip">
+            <h3>Paris Romantic Trip</h3>
+            <p>5 Nights / 6 Days — ₹1,29,999</p>
+            <a class="bookBtn" href="booking.html?destination=Paris Romantic Trip&days=6&price=129999&img=paris.jpg">Book Now</a>
+        </div>
+
+        
+        <div class="card">
+            <img src="Kerala.jpg" alt="Kerala Backwaters">
+            <h3>Kerala Backwaters Cruise</h3>
+            <p>3 Nights / 4 Days — ₹21,499</p>
+            <a class="bookBtn" href="booking.html?destination=Kerala Backwaters Cruise&days=4&price=21499&img=Kerala.jpg">Book Now</a>
+        </div>
+
+        
+        <div class="card">
+            <img src="Ladakh.jpg" alt="Leh Ladakh Bike Trip">
+            <h3>Leh Ladakh Bike Trip</h3>
+            <p>6 Nights / 7 Days — ₹34,999</p>
+            <a class="bookBtn" href="booking.html?destination=Leh Ladakh Bike Trip&days=7&price=34999&img=Ladakh.jpg">Book Now</a>
+        </div>
+
+       
+        <div class="card">
+            <img src="Andaman.jpg" alt="Andaman Islands">
+            <h3>Andaman & Nicobar Islands</h3>
+            <p>4 Nights / 5 Days — ₹42,999</p>
+           <a class="bookBtn" 
+href="booking.html?destination=Andaman%20%26%20Nicobar%20Islands&days=5&price=42999&img=Andaman.jpg">
+Book Now</a>
+
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+
+    <div class="footer-container">
+        
+        <div class="footer-box">
+            <h3>SkyRoute Travels</h3>
+            <p>Your trusted travel partner for holidays, adventures & unforgettable journeys.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+            <p>📞 +91 9619 233 043</p>
+            <p>📧 info@skyroute-travels.com</p>
+            <p>🏢 Mumbai, Maharashtra, India</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="#">Home</a><br>
+            <a href="#packageSection">Packages</a><br>
+            <a href="login.html">Login</a><br>
+            <a href="register.html">Register</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+            <p>
+                <a href="#" class="social">🌐 Instagram</a><br>
+                <a href="#" class="social">📘 Facebook</a><br>
+                <a href="#" class="social">▶️ YouTube</a>
+            </p>
+        </div>
+
+    </div>
+
+    <p class="footer-credit">© 2025 SkyRoute Travels — All Rights Reserved</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
